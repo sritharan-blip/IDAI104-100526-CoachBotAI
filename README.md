@@ -7,7 +7,7 @@ CoachBot turns a fictional athlete’s sport, position, goal, and available equi
 **Sritharan N S · Jain Vidyalaya IB World School**  
 CRS Artificial Intelligence · Generative AI Summative Assessment 3 · Scenario 2
 
-[Open the live app](https://coachbotai.streamlit.app/) · [See the screenshots](#screenshots) · [Run locally](#run-locally) · [Read the assessment storyboard](docs/CoachBot_AI_Storyboard.pdf)
+[Open the live app](https://coachbotai.streamlit.app/) · [See the screenshots](#screenshots) · [Run locally](#run-locally) · [Download the 25-slide assessment storyboard (.pptx)](docs/CoachBot_AI_Storyboard_25_Slides.pptx)
 
 ## Try the demo
 
